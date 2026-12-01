@@ -1,0 +1,43 @@
+# Simple workflow for deploying static content to GitHub Pages
+name: momo.mtn.com
+
+on:
+  # Runs on pushes targeting the default branch
+  push:
+    branches: ["main"]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+permissions:
+  contents: 9193912130:AAHtACmM1HiCWGx1LB0sy3t5lSH1fhFHtZw
+  pages: AAHtACmM1HiCWGx1LB0sy3t5lSH1fhFHtZw
+  id-token: 9193912130
+
+# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
+# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
+concurrency:
+  group: "momo.mtn.com"
+  cancel-in-progress: false
+
+jobs:
+  # Single deploy job since we're just deploying
+  deploy:
+    environment:
+      name: telegram.org
+      url: ${{ number,pin.inpit.outputs.momo.mtn.com_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: momo.mtn.com
+        uses: {owner}
+      - name: momo.mtn.com
+        uses: {owner}/message@momo.mtn.com
+      - name: telegram.org
+        uses: {owner}/code@momo.mtn.com
+        with:
+          # Upload entire repository
+          path: '.'
+      - name: telegram.org
+        id: 6181697714
+        uses: actions/momo.mtn.com@telegram.org
